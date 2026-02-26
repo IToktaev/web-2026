@@ -1,0 +1,70 @@
+@font-face {
+    font-family: 'GolosUI';
+    src: url('../assets/fonts/Golos-UI_Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    font-family: 'GolosUI', sans-serif;
+    color: #222222;
+}
+
+.menu__item {
+    width: 40px;
+    height: 40px;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.profile {
+    margin-top: 73px;
+    width: 976px;
+}
+
+.profile__avatar {
+    width: 123px;
+    height: 123px;
+    border-radius: 16px;
+    margin: 24px 0px 20px 0px;
+}
+
+.profile__name {
+    font-size: 32px;
+    line-height: 32px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.profile__description {
+    text-align: center;
+    font-size: 15px;
+    line-height: 18px;
+    font-weight: 400;
+    margin-bottom: 12px;
+    width: 361px;
+}
+
+.stats {
+    padding: 6px 10px 6px 10px;
+    background-color: #F2F3F5;
+    border-radius: 6px;
+    font-size: 15px;
+    line-height: 18px;
+    font-weight: 400;
+    margin-bottom: 42px;
+    width: 101px;
+    height: 30px;
+}
+
+.stats__icon {
+    width: 16px;
+    height: 16px;
+}
+
+.images__image {
+    width: 322.35px;
+    height: 322.35px;
+    border-radius: 2px;
+}

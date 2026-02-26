@@ -1,0 +1,102 @@
+@font-face {
+    font-family: 'GolosUI';
+    src: url('../assets/fonts/Golos-UI_Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    font-family: 'GolosUI', sans-serif;
+    color: #222222;
+}
+
+.posts {
+    margin-top: 50px;
+}
+
+.post {
+    font-size: 15px;
+    line-height: 18px;
+    font-weight: 400;
+}
+
+.post__header {
+    margin-top: 14px;
+}
+
+.post__avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+}
+
+.post__author-name {
+    font-size: 14px;
+    line-height: 18px;
+    font-weight: 500;
+}
+
+.post__edit-icon {
+    width: 36px;
+    height: 36px;
+}
+
+.post__image-slide-number {
+    color: #FFFFFF;
+    background-color: rgba(34, 34, 34, 0.5);
+    padding: 5px 10px 5px 10px;
+    border-radius: 20px;
+}
+
+.post__arrow {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.6);
+    width: 20px;
+    height: 20px;
+    border-radius: 100%;
+}
+
+.post_arrow_inactive {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.post__image {
+    display: block;
+    margin: 14px 0px 16px 0px;
+}
+
+.post__like-icon {
+    width: 16px;
+    height: 16px;
+}
+
+.post__likes {
+    background-color: rgba(34, 34, 34, 0.05);
+    border-radius: 8px;
+    padding: 6px 12px 6px 12px;
+    width: 68px;
+    height: 30px;
+}
+
+.post__description {
+    width: 474px;
+}
+
+.post__description-expansion, .post__time {
+    color: #808080;
+    display: block;
+} 
+
+.post__time {
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+.menu__item {
+    width: 40px;
+    height: 40px;
+    display: block;
+    margin-bottom: 16px;
+}
+
