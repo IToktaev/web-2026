@@ -11,11 +11,17 @@ body {
     color: #222222;
 }
 
+.post__description-expansion-button, .post__edit-button, .post__arrow {
+    border: none;
+    background: none;
+    padding: 0;
+}
+
 .posts {
     margin-top: 50px;
 }
 
-.post {
+.post{
     font-size: 15px;
     line-height: 18px;
     font-weight: 400;
@@ -35,17 +41,22 @@ body {
     font-size: 14px;
     line-height: 18px;
     font-weight: 500;
+    display: inline;
 }
 
 .post__edit-icon {
-    width: 36px;
-    height: 36px;
+    width: 32px;
+    height: 32px;
+}
+
+.post__image-slide {
+    margin-top: 5px;
 }
 
 .post__image-slide-number {
     color: #FFFFFF;
     background-color: rgba(34, 34, 34, 0.5);
-    padding: 5px 10px 5px 10px;
+    padding: 3px 10px;
     border-radius: 20px;
 }
 
@@ -57,13 +68,20 @@ body {
     border-radius: 100%;
 }
 
+.post__arrow-image {
+    width: 4px;
+    height: 7px;
+}
+
 .post_arrow_inactive {
     background-color: rgba(255, 255, 255, 0.1);
 }
 
 .post__image {
     display: block;
-    margin: 14px 0px 16px 0px;
+    margin: 14px 0;
+    width: 474px;
+    height: 474px;
 }
 
 .post__like-icon {
@@ -74,9 +92,12 @@ body {
 .post__likes {
     background-color: rgba(34, 34, 34, 0.05);
     border-radius: 8px;
-    padding: 6px 12px 6px 12px;
     width: 68px;
     height: 30px;
+}
+
+.post__likes-counter {
+    display: inline;
 }
 
 .post__description {
@@ -86,6 +107,7 @@ body {
 .post__description-expansion, .post__time {
     color: #808080;
     display: block;
+    font-size: 15px;
 } 
 
 .post__time {

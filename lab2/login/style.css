@@ -55,7 +55,7 @@ body {
     color: #FFFFFF;
     font-weight: 500;
     font-size: 16px;
-    padding: 14.5px 125px 14.5px 125px;
+    padding: 15px 125px;
     border-radius: 10px;
     display: block;
     margin-top: 32px;
@@ -65,7 +65,7 @@ body {
     border: none;
     outline: none;
     background: transparent;
-    padding: 13px 12px 13px 12px;
+    padding: 13px 12px;
 }
 
 .login__password-field {
@@ -74,6 +74,12 @@ body {
 
 .login__email-field {
     width: 318px;
+}
+
+.login__eye-off-button {
+    border: none;
+    background: none;
+    padding: 0;
 }
 
 .login__eye-off {

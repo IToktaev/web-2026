@@ -1,38 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>profile</title>
-</head>
-<body>
-    <div class="main">
-        <div class="menu main__menu">
-            <img src="../assets/images/home-icon.png" class="menu__item" alt="Главная">
-            <img src="../assets/images/profile-icon.png" class="menu__item" alt="Профиль">
-            <img src="../assets/images/add-post-icon.png" class="menu__item" alt="Добавить пост">
-        </div>
-        <div class="profile">
-            <img src="../assets/images/ivan-avatar-profile.png" class="profile__avatar" alt="Аватар пользователя">
-            <h2 class="profile__name">Ваня Денисов</h2>
-            <p class="profile__description">
-                Привет! Я системный аналитик в ACME :) Тут моя жизнь только для самых классных!
-            </p>
-            <div class="stats profile__stats">
-                <img src="../assets/images/stats-icon.png" class="stats__icon" alt="Иконка статистики">
-                <span class="stats__info">43 поста</span>
+<html lang="ru">
+    <head>
+        <title>profile</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="main">
+            <nav class="menu">
+                <a href=""><img src="../assets/images/home-icon.png" class="menu__item" width="40" height="40" alt="Главная"></a>
+                <a href=""><img src="../assets/images/profile-icon.png" class="menu__item" width="40" height="40" alt="Профиль"></a>
+                <a href=""><img src="../assets/images/add-post-icon.png" class="menu__item" width="40" height="40" alt="Добавить пост"></a>
+            </nav>
+            <div class="profile">
+                <img src="../assets/images/ivan-avatar-profile.png" class="profile__avatar" width="123" height="123" alt="Аватар пользователя">
+                <h1 class="profile__name">Ваня Денисов</h1>
+                <p class="profile__description">
+                    Привет! Я системный аналитик в ACME :) Тут моя жизнь только для самых классных!
+                </p>
+                <div class="profile__stats">
+                    <img src="../assets/images/stats-icon.png" class="profile__stats-icon" width="16" height="16" alt="Иконка статистики">
+                    <p class="profile__stats-info">43 поста</p>
+                </div>
+                <div class="profile__images">
+                    <img src="../assets/images/profile-snowfall.png" class="profile__image" width="322" height="322" alt="Снегопад">
+                    <img src="../assets/images/profile-houses.png" class="images__image" width="322" height="322" alt="Здания">
+                    <img src="../assets/images/profile-cake.png" class="images__image" width="322" height="322" alt="Торт">
+                    <img src="../assets/images/profile-friends.png" class="images__image" width="322" height="322" alt="Друзья">
+                    <img src="../assets/images/profile-coffee.png" class="images__image" width="322" height="322" alt="Кофе">
+                    <img src="../assets/images/profile-book.png" class="images__image" width="322" height="322" alt="Книга">
+                </div>
             </div>
-
-            <div class="images profile__images">
-                <img src="../assets/images/profile-snowfall.png" class="images__image" alt="Снегопад">
-                <img src="../assets/images/profile-houses.png" class="images__image" alt="Здания">
-                <img src="../assets/images/profile-cake.png" class="images__image" alt="Торт">
-                <img src="../assets/images/profile-friends.png" class="images__image" alt="Друзья">
-                <img src="../assets/images/profile-coffee.png" class="images__image" alt="Кофе">
-                <img src="../assets/images/profile-book.png" class="images__image" alt="Книга">
-            </div>
         </div>
-    </div>
-</body>
+    </body>
 </html>
