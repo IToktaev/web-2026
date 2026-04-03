@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>login</title>
+    </head>
+    <body>
+        <div class="login">
+            <div class="login__promo">
+                <h1 class="login__title">Войти</h1>
+                <img src="../assets/images/login-portrait.png" class="login__image" width="462" height="501" alt="Портрет пользователя">
+            </div>
+            <form class="login__form">
+                <label class="login__input-label" for="email">Электропочта</label>
+                <div class="login__input-box">
+                    <input class="login__input-field login__email-field" type="text" id="email">
+                </div>
+                <span class="login__input-comment">Введите электропочту в формате *****@***.**</span>
+                <label class="login__input-label" for="password">Пароль</label>
+                <div class="login__input-box">
+                    <input class="login__input-field login__password-field" type="password" id="password">
+                    <button class="login__eye-off-button">
+                        <img src="../assets/images/eye-off.png" class="login__eye-off" width="24" height="24" alt="Показать/скрыть пароль">
+                    </button>
+                </div>
+                <button class="login__button">Продолжить</button>
+            </form>
+        </div>
+    </body>
+</html>

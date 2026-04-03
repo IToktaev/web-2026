@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <title>home</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="main">
+            <nav class="menu">
+                <a href=""><img src="../assets/images/home-icon.png" class="menu__item" width="40" height="40" alt="Главная"></a>
+                <a href=""><img src="../assets/images/profile-icon.png" class="menu__item" width="40" height="40" alt="Профиль"></a>
+                <a href=""><img src="../assets/images/add-post-icon.png" class="menu__item" width="40" height="40" alt="Добавить пост"></a>
+            </nav>
+            <div class="posts">
+                <div class="post">
+                    <div class="post__header">
+                        <div class="post__author">
+                            <img src="../assets/images/avatar-ivan.png" class="post__avatar" width="32" height="32" alt="Аватар Вани"> 
+                            <p class="post__author-name">
+                                Ваня Денисов
+                            </p>
+                        </div>
+                        <button class="post__edit-button">
+                            <img src="../assets/images/edit-button.png" class="post__edit-icon" width="32" height="32" alt="Редактировать">
+                        </button>
+                    </div>
+                    <div class="post__image-slide">
+                        <span class="post__image-slide-number">1/3</span>
+                        <button class="post__arrow">
+                            <img src="../assets/images/right-arrow.png" class="post__arrow-image" width="4" height="7" alt="Вперед">
+                        </button>
+                        <button class="post__arrow post__arrow-inactive">
+                            <img src="../assets/images/left-arrow.png" class="post__arrow-image" width="4" height="7" alt="Назад">
+                        </button>
+                        <img src="../assets/images/post-image-ivan.png" class="post__image" width="474" height="474" alt="Фотография поста">
+                    </div>
+                    <div class="post__likes">
+                        <img src="../assets/images/like.png" class="post__like-icon" width="16" height="16" alt="Лайк">
+                        <p class="post__likes-counter">203</p>
+                    </div>
+                    <p class="post__description">
+                        Так красиво сегодня на улице! Настоящая зима)))
+                        Вспоминается Бродский: «Поздно ночью, в уснувшей долине, на самом дне,
+                        в гор...»
+                    </p>
+                    <button class="post__description-expansion-button">
+                        <span class="post__description-expansion">ещё</span>
+                    </button>
+                    <span class="post__time">2 часа назад</span>
+                </div>
+                <div class="post">
+                    <div class="post__header">
+                        <div class="post__author">
+                            <img src="../assets/images/avatar-lisa.png" class="post__avatar" width="32" height="32" alt="Аватар Лизы">
+                            <p class="post__author-name">
+                                Лиза Дёмина
+                            </p>
+                        </div>
+                        <button class="post__edit-button">
+                            <img src="../assets/images/edit-button.png" class="post__edit-icon" width="32" height="32" alt="Редактировать">
+                        </button>
+                    </div>
+                    <div class="post__image-slide">
+                        <span class="post__image-slide-number">1/3</span>
+                        <button class="post__arrow">
+                            <img src="../assets/images/right-arrow.png" width="4" height="7" alt="Вперед">
+                        </button>
+                        <button class="post__arrow post__arrow_inactive">
+                            <img src="../assets/images/left-arrow.png" width="4" height="7" alt="Назад">
+                        </button>
+                        <img src="../assets/images/post-image-lisa.png" class="post__image" width="474" height="474" alt="Фотография поста Лизы">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
